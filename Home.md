@@ -2,7 +2,7 @@
 
  Here I have developed an **Finance Service** using **Java, Spring and RESTfull Service**
   
- Here calculations like **Annual Payment Rate(APR), Least Monthly Payment, Loan Monthly Payment and  Loan Number   Payment** were implemented. 
+ Here services like **Annual Payment Rate(APR), Least Monthly Payment, Loan Monthly Payment and  Loan Number   Payment** were implemented. 
  
 ##### Annual Payment Rate(APR):
 * Loan Amount (C)
